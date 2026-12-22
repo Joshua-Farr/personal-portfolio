@@ -75,7 +75,7 @@ function App() {
           </Route>
 
           <Route
-            path="/christmas-2027-Jacob-Farr"
+            path="/christmas-2026-Jacob-Farr"
             element={
               <Suspense fallback={<ChristmasFallback />}>
                 <ChristmasRoute />
@@ -83,7 +83,7 @@ function App() {
             }
           />
           <Route
-            path="/christmas-2027-Dorotty-Ortega"
+            path="/christmas-2026-Dorotty-Ortega"
             element={
               <Suspense fallback={<ChristmasFallback />}>
                 <ChristmasRoute />

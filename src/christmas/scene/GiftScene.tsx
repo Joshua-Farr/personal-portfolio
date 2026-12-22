@@ -1,8 +1,15 @@
 import { ContactShadows } from "@react-three/drei";
-import { Canvas } from "@react-three/fiber";
+import { Canvas, useFrame } from "@react-three/fiber";
 import { Suspense } from "react";
 import type { UnboxStage } from "../state/experienceMachine";
 import { GiftBox } from "./GiftBox";
+
+function CameraAim() {
+  useFrame(({ camera }) => {
+    camera.lookAt(0, 0.02, 0);
+  });
+  return null;
+}
 
 type GiftSceneProps = {
   recipientName: string;
@@ -27,12 +34,14 @@ export function GiftScene({
     <Canvas
       shadows
       dpr={[1, 1.6]}
-      camera={{ position: [1.55, 0.95, 3.25], fov: 36 }}
+      camera={{ position: [1.65, 0.52, 5.35], fov: 36 }}
       gl={{ antialias: true, alpha: true, powerPreference: "high-performance" }}
-      onCreated={({ gl }) => {
+      onCreated={({ gl, camera }) => {
         gl.setClearColor(0x000000, 0);
+        camera.lookAt(0, 0.02, 0);
       }}
     >
+      <CameraAim />
       <ambientLight intensity={0.72} color="#f6e7c8" />
       <hemisphereLight args={["#ffe9c2", "#163226", 0.55]} />
       <directionalLight

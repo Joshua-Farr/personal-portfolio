@@ -31,12 +31,12 @@ npm run build
 | `cd functions && npm run seed -- --print-plan` | Preview Impact/Codex seed (no writes) |
 | `cd functions && npm run seed` | Seed Impact / Codex config (see [`SEED.md`](docs/billing/SEED.md)) |
 
-## Christmas 2027 gift experience
+## Christmas 2026 gift experience
 
 Two private gift links live on this same site:
 
-- https://joshfarr.com/christmas-2027-Jacob-Farr
-- https://joshfarr.com/christmas-2027-Dorotty-Ortega
+- https://joshfarr.com/christmas-2026-Jacob-Farr
+- https://joshfarr.com/christmas-2026-Dorotty-Ortega
 
 Each link loads only that recipient's present, photograph, and message.
 
@@ -55,7 +55,7 @@ Jacob's reveal currently shows his custom signature logo stamp for jewelry and l
 ### Add another recipient
 
 1. Add a new record to `src/christmas/config/gifts.ts` with a unique `routeSlug`.
-2. Add a matching route in `src/App.tsx`, or rely on the `christmas-2027-` catch-all.
+2. Add a matching route in `src/App.tsx`, or rely on the `christmas-2026-` catch-all.
 3. Add the photograph under `public/christmas/photos/`.
 
 Asset licenses are listed in `src/christmas/ASSETS.md`.

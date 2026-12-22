@@ -31,7 +31,7 @@ export function ChristmasRoute() {
 
 export function ChristmasCatchAll() {
   const { pathname } = useLocation();
-  if (!pathname.startsWith("/christmas-2027-")) {
+  if (!pathname.startsWith("/christmas-2026-") && !pathname.startsWith("/christmas-2027-")) {
     return null;
   }
 

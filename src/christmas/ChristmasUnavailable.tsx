@@ -14,7 +14,7 @@ export function ChristmasUnavailable({
     <div className="cx-root">
       <div className="cx-unavailable">
         <div>
-          <p className="cx-kicker">Christmas 2027</p>
+          <p className="cx-kicker">Christmas 2026</p>
           <h1 className="cx-title">{title}</h1>
           <p className="cx-hint">{message}</p>
         </div>

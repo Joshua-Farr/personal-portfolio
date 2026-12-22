@@ -1,4 +1,4 @@
-# Christmas 2027 asset reference
+# Christmas 2026 asset reference
 
 Dorotty's gift photograph and both personalized Christmas messages are still placeholders until the real files and copy are provided.
 

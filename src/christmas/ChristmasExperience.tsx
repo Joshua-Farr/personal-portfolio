@@ -126,7 +126,7 @@ export function ChristmasExperience({ gift }: { gift: Gift }) {
 
       <div className="cx-stage">
         <div className="cx-copy">
-          <p className="cx-kicker">Christmas 2027</p>
+          <p className="cx-kicker">Christmas 2026</p>
           <h1 className="cx-title">There's something special waiting for you...</h1>
           {interactive && <p className="cx-hint">Give your present a little shake!</p>}
         </div>

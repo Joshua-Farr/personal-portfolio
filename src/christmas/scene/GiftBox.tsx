@@ -154,7 +154,7 @@ export function GiftBox({
 
       if (unboxStage === "anticipation") {
         group.position.y = Math.sin(t * Math.PI) * 0.12;
-          state.camera.position.z = MathUtils.lerp(state.camera.position.z, 2.85, 0.06);
+          state.camera.position.z = MathUtils.lerp(state.camera.position.z, 4.35, 0.06);
       }
 
       if (unboxStage === "bow" && bow.current) {
@@ -194,7 +194,7 @@ export function GiftBox({
             child.position.y = 0.15 + ((idleTime.current * 0.4 + index * 0.12) % 0.9);
           });
         }
-        state.camera.position.z = MathUtils.lerp(state.camera.position.z, 2.7, 0.05);
+        state.camera.position.z = MathUtils.lerp(state.camera.position.z, 4.15, 0.05);
       }
 
       if (stageProgress.current >= 1 && completedStage.current !== unboxStage) {
@@ -202,7 +202,7 @@ export function GiftBox({
         onStageComplete(unboxStage);
       }
     } else if (unboxStage === "idle") {
-      state.camera.position.z = MathUtils.lerp(state.camera.position.z, 3.25, 0.05);
+      state.camera.position.z = MathUtils.lerp(state.camera.position.z, 5.35, 0.05);
       if (innerLight.current) innerLight.current.intensity = 0;
       if (sparkles.current) sparkles.current.visible = false;
     }
