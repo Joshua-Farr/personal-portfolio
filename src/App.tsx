@@ -1,4 +1,5 @@
 import "./App.css";
+import { lazy, Suspense } from "react";
 import { MainPage } from "./components/MainPage";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import { PomoCode } from "./components/PomoCode";
@@ -20,6 +21,29 @@ import { AdminProjectDetail } from "./pages/billing/admin/AdminProjectDetail";
 import { AdminInvoices } from "./pages/billing/admin/AdminInvoices";
 import { AdminSubscriptions } from "./pages/billing/admin/AdminSubscriptions";
 import { AdminAuditLog } from "./pages/billing/admin/AdminAuditLog";
+
+const ChristmasRoute = lazy(() =>
+  import("./christmas/ChristmasRoute").then((module) => ({
+    default: module.ChristmasRoute,
+  }))
+);
+
+const ChristmasCatchAll = lazy(() =>
+  import("./christmas/ChristmasRoute").then((module) => ({
+    default: module.ChristmasCatchAll,
+  }))
+);
+
+function ChristmasFallback() {
+  return (
+    <div
+      style={{
+        minHeight: "100dvh",
+        background: "#07140f",
+      }}
+    />
+  );
+}
 
 function App() {
   return (
@@ -49,6 +73,31 @@ function App() {
             <Route path="subscriptions" element={<AdminSubscriptions />} />
             <Route path="audit" element={<AdminAuditLog />} />
           </Route>
+
+          <Route
+            path="/christmas-2027-Jacob-Farr"
+            element={
+              <Suspense fallback={<ChristmasFallback />}>
+                <ChristmasRoute />
+              </Suspense>
+            }
+          />
+          <Route
+            path="/christmas-2027-Dorotty-Ortega"
+            element={
+              <Suspense fallback={<ChristmasFallback />}>
+                <ChristmasRoute />
+              </Suspense>
+            }
+          />
+          <Route
+            path="*"
+            element={
+              <Suspense fallback={<ChristmasFallback />}>
+                <ChristmasCatchAll />
+              </Suspense>
+            }
+          />
         </Routes>
       </BrowserRouter>
     </AuthProvider>

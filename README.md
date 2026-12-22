@@ -30,3 +30,32 @@ npm run build
 | `npm run test:e2e` | Playwright smoke (billing routes) |
 | `cd functions && npm run seed -- --print-plan` | Preview Impact/Codex seed (no writes) |
 | `cd functions && npm run seed` | Seed Impact / Codex config (see [`SEED.md`](docs/billing/SEED.md)) |
+
+## Christmas 2027 gift experience
+
+Two private gift links live on this same site:
+
+- https://joshfarr.com/christmas-2027-Jacob-Farr
+- https://joshfarr.com/christmas-2027-Dorotty-Ortega
+
+Each link loads only that recipient's present, photograph, and message.
+
+### Update a gift
+
+1. Add the real photograph to `public/christmas/photos/`.
+2. Edit that recipient in `src/christmas/config/gifts.ts`:
+   - `giftImageUrl`
+   - `personalMessage`
+   - `recipientName` / `senderName` if needed
+   - `isActive` to show or hide the experience
+3. Commit and push to `main` so Netlify rebuilds.
+
+Jacob's reveal currently shows his custom signature logo stamp for jewelry and leather, and notes that it is being commissioned and manufactured in Lisbon, Portugal. Dorotty's photograph and both personalized Christmas messages remain placeholders until the real content is provided.
+
+### Add another recipient
+
+1. Add a new record to `src/christmas/config/gifts.ts` with a unique `routeSlug`.
+2. Add a matching route in `src/App.tsx`, or rely on the `christmas-2027-` catch-all.
+3. Add the photograph under `public/christmas/photos/`.
+
+Asset licenses are listed in `src/christmas/ASSETS.md`.
