@@ -11,6 +11,12 @@ export function GiftReveal({
   onReplay: () => void;
 }) {
   const showPersonalMessage = gift.personalMessage !== PLACEHOLDER_MESSAGE;
+  const messageParagraphs = showPersonalMessage
+    ? gift.personalMessage
+        .split(/\n\s*\n/)
+        .map((paragraph) => paragraph.trim())
+        .filter(Boolean)
+    : [];
 
   return (
     <motion.div
@@ -20,7 +26,7 @@ export function GiftReveal({
       transition={{ duration: reducedMotion ? 0 : 0.6 }}
     >
       <motion.div
-        className={`cx-photo-frame${gift.giftTitle ? " cx-photo-frame-stamp" : ""}`}
+        className={`cx-photo-frame${gift.giftImageFrame === "stamp" ? " cx-photo-frame-stamp" : ""}`}
         initial={reducedMotion ? false : { opacity: 0, scale: 0.92 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: reducedMotion ? 0 : 0.7, ease: "easeOut" }}
@@ -38,10 +44,12 @@ export function GiftReveal({
       >
         {gift.giftTitle && <p className="cx-gift-title">{gift.giftTitle}</p>}
         {gift.giftCaption && <p className="cx-gift-caption">{gift.giftCaption}</p>}
-        {showPersonalMessage && <p>{gift.personalMessage}</p>}
+        {messageParagraphs.map((paragraph) => (
+          <p key={paragraph}>{paragraph}</p>
+        ))}
         <p className="cx-merry">Merry Christmas!</p>
         <p className="cx-signoff">love, Josh</p>
-        <div className="cx-actions" style={{ marginTop: "1.1rem" }}>
+        <div className="cx-actions" style={{ marginTop: "0.85rem" }}>
           <button type="button" className="cx-btn cx-btn-secondary" onClick={onReplay}>
             Replay unboxing
           </button>

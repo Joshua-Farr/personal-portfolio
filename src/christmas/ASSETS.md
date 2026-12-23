@@ -1,6 +1,6 @@
 # Christmas 2026 asset reference
 
-Dorotty's gift photograph and both personalized Christmas messages are still placeholders until the real files and copy are provided.
+Jacob's personalized Christmas message is still a placeholder until the real copy is provided. Dorotty's gift card reveal uses the supplied day spa service photograph and Christmas message.
 
 ## Photographs
 
@@ -8,9 +8,10 @@ Dorotty's gift photograph and both personalized Christmas messages are still pla
 | --- | --- | --- | --- | --- |
 | `jacob-signature-stamp.png` | Provided by Josh Farr | Jacob Farr signature logo, supplied for this gift | Personal gift asset | None |
 | `jacob-placeholder.svg` | Created for this project | Josh Farr / project implementation | Original placeholder, unused | None |
-| `dorotty-placeholder.svg` | Created for this project | Josh Farr / project implementation | Original placeholder | None |
+| `dorotty-day-spa.jpg` | Provided by Josh Farr | Day spa service photograph, supplied as the gift-card placeholder | Personal gift asset | None |
+| `dorotty-placeholder.svg` | Created for this project | Josh Farr / project implementation | Original placeholder, unused | None |
 
-Jacob's reveal uses the custom signature logo for his metal jewelry and leather stamp, and says the stamp is being commissioned and manufactured in Lisbon, Portugal. Replace Dorotty's placeholder in `public/christmas/photos/` and update `giftImageUrl` in `src/christmas/config/gifts.ts` when her photograph is ready.
+Jacob's reveal uses the custom signature logo for his metal jewelry and leather stamp, and says the stamp is being commissioned and manufactured in Lisbon, Portugal. Dorotty's reveal uses a day spa service photograph for her $115 local day spa gift card.
 
 ## Music
 
@@ -33,7 +34,7 @@ Keep this credit with the project records for the bundled track.
 
 ## Visuals
 
-Snowfall, wrapping paper, ribbon, bow, lighting, confetti, and the 3D gift are generated in the application. No third-party 3D model, Lottie file, or stock photograph is bundled.
+Snowfall, wrapping paper, ribbon, bow, lighting, confetti, and the 3D gift are generated in the application. The day spa service photograph is a personal gift asset supplied for Dorotty's reveal. No third-party 3D model or Lottie file is bundled.
 
 Google Fonts used on gift pages only:
 

@@ -124,7 +124,7 @@ export function ChristmasExperience({ gift }: { gift: Gift }) {
       <Confetti active={confetti && !reducedMotion} />
       <div className="cx-glow" />
 
-      <div className="cx-stage">
+      <div className={`cx-stage${showReveal ? " cx-stage-hidden" : ""}`}>
         <div className="cx-copy">
           <p className="cx-kicker">Christmas 2026</p>
           <h1 className="cx-title">There's something special waiting for you...</h1>
