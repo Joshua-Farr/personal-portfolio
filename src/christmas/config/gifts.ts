@@ -5,6 +5,7 @@ export type Gift = {
   routeSlug: string;
   giftImageUrl: string;
   giftImageAlt?: string;
+  giftImageFrame?: "photo" | "stamp";
   giftTitle?: string;
   giftCaption?: string;
   personalMessage: string;
@@ -25,6 +26,7 @@ export const gifts: Gift[] = [
     routeSlug: "christmas-2026-Jacob-Farr",
     giftImageUrl: "/christmas/photos/jacob-signature-stamp.png",
     giftImageAlt: "Jacob Farr custom signature stamp logo",
+    giftImageFrame: "stamp",
     giftTitle: "A custom metal logo stamp",
     giftCaption:
       "For jewelry and leather, made from your signature. It is currently being commissioned and manufactured in Lisbon, Portugal, and should arrive in a few weeks.",
@@ -39,12 +41,15 @@ export const gifts: Gift[] = [
     recipientName: "Dorotty Ortega",
     senderName: "Josh Farr",
     routeSlug: "christmas-2026-Dorotty-Ortega",
-    giftImageUrl: "/christmas/photos/dorotty-placeholder.svg",
-    personalMessage: PLACEHOLDER_MESSAGE,
+    giftImageUrl: "/christmas/photos/dorotty-day-spa.jpg",
+    giftImageAlt: "Day spa facial treatment representing the gift card services",
+    giftTitle: "A $115 day spa gift card",
+    personalMessage:
+      "Merry Christmas Titi!\n\nSad we couldn't see you for Christmas this year but forever grateful to have you in my life. Got you this $115 voucher for the area's best-rated day spa so you can treat yourself to a relaxing afternoon of self-care (your pick of their services) after you get back from all of your travels!",
     backgroundTheme: "christmas-2026",
     isActive: true,
     createdAt: "2026-12-19T00:00:00.000Z",
-    updatedAt: "2026-12-19T00:00:00.000Z",
+    updatedAt: "2026-12-23T00:00:00.000Z",
   },
 ];
 
