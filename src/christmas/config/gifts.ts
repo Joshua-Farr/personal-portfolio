@@ -43,9 +43,9 @@ export const gifts: Gift[] = [
     routeSlug: "christmas-2026-Dorotty-Ortega",
     giftImageUrl: "/christmas/photos/dorotty-day-spa.jpg",
     giftImageAlt: "Day spa facial treatment representing the gift card services",
-    giftTitle: "A $115 day spa gift card",
+    giftTitle: "A day spa gift card",
     personalMessage:
-      "Merry Christmas Titi!\n\nSad we couldn't see you for Christmas this year but forever grateful to have you in my life. Got you this $115 voucher for the area's best-rated day spa so you can treat yourself to a relaxing afternoon of self-care (your pick of their services) after you get back from all of your travels!",
+      "Merry Christmas Titi!\n\nSad we couldn't see you for Christmas this year but forever grateful to have you in my life. Got you a voucher for the area's best-rated day spa so you can treat yourself to a relaxing afternoon of self-care (your pick of their services) after you get back from all of your travels!\n\nI'll send the gift card via email later today!",
     backgroundTheme: "christmas-2026",
     isActive: true,
     createdAt: "2026-12-19T00:00:00.000Z",

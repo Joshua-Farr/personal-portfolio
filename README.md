@@ -50,7 +50,7 @@ Each link loads only that recipient's present, photograph, and message.
    - `isActive` to show or hide the experience
 3. Commit and push to `main` so Netlify rebuilds.
 
-Jacob's reveal currently shows his custom signature logo stamp for jewelry and leather, and notes that it is being commissioned and manufactured in Lisbon, Portugal. Dorotty's reveal shows a day spa service photograph, a $115 local day spa gift card, and her Christmas message. Jacob's personalized Christmas message remains a placeholder until the real copy is provided.
+Jacob's reveal currently shows his custom signature logo stamp for jewelry and leather, and notes that it is being commissioned and manufactured in Lisbon, Portugal. Dorotty's reveal shows a day spa service photograph, a local day spa gift card, and her Christmas message. Jacob's personalized Christmas message remains a placeholder until the real copy is provided.
 
 ### Add another recipient
 

@@ -422,8 +422,13 @@ html.christmas-experience label {
 }
 
 @media (max-height: 860px) {
+  .cx-reveal {
+    padding-top: max(0.7rem, env(safe-area-inset-top));
+    padding-bottom: max(0.7rem, env(safe-area-inset-bottom));
+  }
+
   .cx-photo-frame:not(.cx-photo-frame-stamp) img {
-    max-height: min(28vh, 230px);
+    max-height: min(25vh, 200px);
   }
 
   .cx-message {
@@ -436,6 +441,12 @@ html.christmas-experience label {
 
   .cx-merry {
     margin-top: 0.6rem !important;
+  }
+}
+
+@media (max-height: 780px) {
+  .cx-photo-frame:not(.cx-photo-frame-stamp) img {
+    max-height: min(22vh, 170px);
   }
 }
 
