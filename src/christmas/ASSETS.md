@@ -11,7 +11,7 @@ Jacob's personalized Christmas message is still a placeholder until the real cop
 | `dorotty-day-spa.jpg` | Provided by Josh Farr | Day spa service photograph, supplied as the gift-card placeholder | Personal gift asset | None |
 | `dorotty-placeholder.svg` | Created for this project | Josh Farr / project implementation | Original placeholder, unused | None |
 
-Jacob's reveal uses the custom signature logo for his metal jewelry and leather stamp, and says the stamp is being commissioned and manufactured in Lisbon, Portugal. Dorotty's reveal uses a day spa service photograph for her $115 local day spa gift card.
+Jacob's reveal uses the custom signature logo for his metal jewelry and leather stamp, and says the stamp is being commissioned and manufactured in Lisbon, Portugal. Dorotty's reveal uses a day spa service photograph for her local day spa gift card.
 
 ## Music
 
