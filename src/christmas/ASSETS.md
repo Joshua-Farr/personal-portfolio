@@ -1,6 +1,6 @@
 # Christmas 2026 asset reference
 
-Jacob's personalized Christmas message is still a placeholder until the real copy is provided. Dorotty's gift card reveal uses the supplied day spa service photograph and Christmas message.
+Jacob's personalized Christmas message is still a placeholder until the real copy is provided. Dorotty's gift card reveal uses the supplied day spa service photograph and Christmas message. Ellie's packing-cube reveal uses the supplied suitcase photograph and Christmas message.
 
 ## Photographs
 
@@ -10,8 +10,9 @@ Jacob's personalized Christmas message is still a placeholder until the real cop
 | `jacob-placeholder.svg` | Created for this project | Josh Farr / project implementation | Original placeholder, unused | None |
 | `dorotty-day-spa.jpg` | Provided by Josh Farr | Day spa service photograph, supplied as the gift-card placeholder | Personal gift asset | None |
 | `dorotty-placeholder.svg` | Created for this project | Josh Farr / project implementation | Original placeholder, unused | None |
+| `ellie-packing-cubes.jpg` | Provided by Josh Farr | Suitcase packed with packing cubes, supplied for this gift | Personal gift asset | None |
 
-Jacob's reveal uses the custom signature logo for his metal jewelry and leather stamp, and says the stamp is being commissioned and manufactured in Lisbon, Portugal. Dorotty's reveal uses a day spa service photograph for her local day spa gift card.
+Jacob's reveal uses the custom signature logo for his metal jewelry and leather stamp, and says the stamp is being commissioned and manufactured in Lisbon, Portugal. Dorotty's reveal uses a day spa service photograph for her local day spa gift card. Ellie's reveal uses a photograph of packing cubes arranged in an open suitcase.
 
 ## Music
 
