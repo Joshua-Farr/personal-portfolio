@@ -51,6 +51,21 @@ export const gifts: Gift[] = [
     createdAt: "2026-12-19T00:00:00.000Z",
     updatedAt: "2026-12-23T00:00:00.000Z",
   },
+  {
+    id: "christmas-2026-ellie-capron",
+    recipientName: "Ellie Capron",
+    senderName: "Josh Farr",
+    routeSlug: "christmas-2026-Ellie-Capron",
+    giftImageUrl: "/christmas/photos/ellie-packing-cubes.jpg",
+    giftImageAlt: "Open suitcase packed with teal packing cubes",
+    giftTitle: "Packing cubes",
+    personalMessage:
+      "2027 is going to be a year full of fun adventures for both you and Jacob!\n\nWanted to make sure that you and your luggage are well taken care of during all your travels so I got you some packing cubes to help alleviate the stress of luggage.\n\nLooking forward to getting to know you more in Mexico next week.",
+    backgroundTheme: "christmas-2026",
+    isActive: true,
+    createdAt: "2026-12-25T00:00:00.000Z",
+    updatedAt: "2026-12-25T00:00:00.000Z",
+  },
 ];
 
 export function normalizeGiftSlug(slug: string): string {

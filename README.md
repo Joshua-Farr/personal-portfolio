@@ -33,10 +33,11 @@ npm run build
 
 ## Christmas 2026 gift experience
 
-Two private gift links live on this same site:
+Three private gift links live on this same site:
 
 - https://joshfarr.com/christmas-2026-Jacob-Farr
 - https://joshfarr.com/christmas-2026-Dorotty-Ortega
+- https://joshfarr.com/christmas-2026-Ellie-Capron
 
 Each link loads only that recipient's present, photograph, and message.
 
@@ -50,7 +51,7 @@ Each link loads only that recipient's present, photograph, and message.
    - `isActive` to show or hide the experience
 3. Commit and push to `main` so Netlify rebuilds.
 
-Jacob's reveal currently shows his custom signature logo stamp for jewelry and leather, and notes that it is being commissioned and manufactured in Lisbon, Portugal. Dorotty's reveal shows a day spa service photograph, a local day spa gift card, and her Christmas message. Jacob's personalized Christmas message remains a placeholder until the real copy is provided.
+Jacob's reveal currently shows his custom signature logo stamp for jewelry and leather, and notes that it is being commissioned and manufactured in Lisbon, Portugal. Dorotty's reveal shows a day spa service photograph, a local day spa gift card, and her Christmas message. Ellie's reveal shows a packed suitcase of packing cubes and her Christmas message. Jacob's personalized Christmas message remains a placeholder until the real copy is provided.
 
 ### Add another recipient
 

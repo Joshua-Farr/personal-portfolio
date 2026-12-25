@@ -91,6 +91,14 @@ function App() {
             }
           />
           <Route
+            path="/christmas-2026-Ellie-Capron"
+            element={
+              <Suspense fallback={<ChristmasFallback />}>
+                <ChristmasRoute />
+              </Suspense>
+            }
+          />
+          <Route
             path="*"
             element={
               <Suspense fallback={<ChristmasFallback />}>
